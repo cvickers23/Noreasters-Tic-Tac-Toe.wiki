@@ -1,12 +1,12 @@
 # Welcome to the Noreasters-Tic-Tac-Toe wiki!
 
 ## How to start the game
-To start the game follow these steps:
-1. Download all files from this repository and extract them into a folder
-2. Open the folder with the extracted files
-3. Double click the file main.py and the game will launch in the command line
-   * If the game launches into IDLE instead, press f5 to run the code
-5. Read the messages and follow the prompts to play the game!
+After downloading/extracting the files based on the instructions in the readme file:
+1. * Windows: Double click on the file within the extracted project folder "main.py"
+   * Mac: Right click on the extracted project folder. Click "New Terminal at Folder". Type following command in the terminal window, "Python main.py", and then hit enter.
+2. The game will display the rules for you to read
+3. You will be prompted for input when it is your turn to enter information
+4. Follow instructions and input info as needed during gameplay
 
 ## Assumptions around user input
 * User will answer prompts using English
