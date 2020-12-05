@@ -6,6 +6,7 @@ To start the game follow these steps:
 2. Open the folder with the downloaded files
 3. Double click the file main.py
 4. The game will launch in the command line
+5. Read the messages and follow the prompts to play the game!
 
 ## Assumptions around user input
 * User will answer prompts using English
