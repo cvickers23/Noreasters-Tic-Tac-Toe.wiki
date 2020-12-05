@@ -48,5 +48,7 @@ There are three ways in which the game can end:
 <li>The game is prematurely ended by exiting out of the program.</li>
 </ol>
 
+After the game ends, the users are prompted to select whether to play another game or quit the program.
+
 ## How to find the logs to get information on what happened during a game
 Inside of the folder downloaded from the game's GitHub repository, there is a file called "game_log.log". As a game is played, information on what happened during the game is logged in this file. This includes details regarding turns played and game status.
