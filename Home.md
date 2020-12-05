@@ -1,7 +1,7 @@
 # Welcome to the Noreasters-Tic-Tac-Toe wiki!
 
 ## How to start the game
-### To start the game follow these steps:
+To start the game follow these steps:
 1. Download all files from this repository
 2. Open the folder with the downloaded files
 3. Double click the file main.py
