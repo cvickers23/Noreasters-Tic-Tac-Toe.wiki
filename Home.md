@@ -2,10 +2,10 @@
 
 ## How to start the game
 To start the game follow these steps:
-1. Download all files from this repository
-2. Open the folder with the downloaded files
-3. Double click the file main.py
-4. The game will launch in the command line
+1. Download all files from this repository and extract them into a folder
+2. Open the folder with the extracted files
+3. Double click the file main.py and the game will launch in the command line
+   * If the game launches into IDLE instead, press f5 to run the code
 5. Read the messages and follow the prompts to play the game!
 
 ## Assumptions around user input
