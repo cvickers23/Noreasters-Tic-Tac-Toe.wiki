@@ -1,8 +1,24 @@
 # Welcome to the Noreasters-Tic-Tac-Toe wiki!
 
 ## How to start the game
+### To start the game follow these steps:
+1. Download all files from this repository
+2. Open the folder with the downloaded files
+3. Double click the file main.py
+4. The game will launch in the command line
+
 ## Assumptions around user input
+
 ## Explanation of software messages/output/ and how to read the board
+Upon game start, the game will display the rules of the game and an example game board. The board will be a 3x3 grid with numbered cells 1-9 increasing from left to right and starting from the top left corner of the grid. After the first row of 3 cells, you will read the next row down from left to right again and repeat this for the third row.  
+  
+There will also be various messages you might see during gameplay:
+* The message "That is an invalid input. Try again with a number 1-9." means you have not entered a number 1-9 to select a cell
+* The message "That spot has already been filled! Try again." means the cell you selected already has an X or O in it.
+* The message "Players cannot have empty names..." means you have entered an empty string for player names.
+* The message "Players cannot have the same name..." means both players entered the same name and one needs to be changed to avoid confusion.
+* The message "Please enter either X/x or O/o." means you have not entered X, x, O, or o for symbol selection.
+* The message "That was not a valid input, please try again." means you have not entered yes/no or a variation on those words in response to the program asking if you want to play again
 
 ## Explanation of user inputs/ and how to determine the cell number to enter for play
 Upon game start, you will be asked to input names for player 1 and player 2. These numbers are not determinative of turn order. The player randomly chosen to go first will be asked to select a token (X/O), and the other token will be assigned to the other player. For the duration of play, players will be asked to enter an index corresponding to an open (unfilled) spot on the tic-tac-toe board, where they would like to place their token. To determine the index of the desired cell, review the example game board displayed at game start. The game board of the previous turn, if one has been played, will be displayed at the start of the turn, showing which spots remain unfilled. When the game has ended, players will be asked whether they would like to play again.
